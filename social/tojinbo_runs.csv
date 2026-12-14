@@ -23,3 +23,5 @@ run_date,platform,fetched,capped,covered_from,covered_to
 2026-12-01,youtube,143,True,2026-11-23,2026-11-30
 2026-12-08,bluesky,11,False,2026-11-28,2026-12-07
 2026-12-08,youtube,177,True,2026-11-29,2026-12-07
+2026-12-15,bluesky,10,False,2026-12-05,2026-12-14
+2026-12-15,youtube,93,True,2026-12-07,2026-12-14
