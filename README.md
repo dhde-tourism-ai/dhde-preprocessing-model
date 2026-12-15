@@ -70,6 +70,16 @@ use data that lives elsewhere, set `DHDE_WORKSPACE_ROOT` to that folder. A
 missing repo shows up as that source's error in the coverage report
 instead of stopping the build.
 
+**Weather cache (saves ~20 minutes on a fresh workspace).** On an empty
+workspace the first build scrapes JMA one day at a time (about 20 minutes per
+weather station). To skip that, download
+[`jma_cache.zip`](https://drive.google.com/file/d/1758kJ-MWPY9rEZ3DKkaDCTjtMlOylY0P/view?usp=sharing)
+(six Fukui sites, 2024-12-01 to 2026-12-16) and unzip it into
+`$DHDE_WORKSPACE_ROOT/jma_cache/`. Later runs fetch only the days after the
+cache ends. Alternatively, `python scripts/prefetch_weather.py <node> ...`
+downloads the weather for the given sites and nothing else. The data is from the
+Japan Meteorological Agency (https://www.jma.go.jp/), used under its terms of use.
+
 **Some sources need keys**, read from environment variables, never from
 config (this repo is public): `TOMTOM_API_KEY` for road congestion,
 `RAKUTEN_APP_ID` and `RAKUTEN_ACCESS_KEY` for Rakuten hotel availability.
