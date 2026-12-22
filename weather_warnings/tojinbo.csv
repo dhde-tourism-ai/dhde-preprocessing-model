@@ -56,4 +56,4 @@ code,hazard,level,name_ja,name_en,first_seen,last_seen,report_datetime,active
 16,wave,2,波浪注意報,High waves advisory,2026-12-17T01:48+00:00,2026-12-19T00:31+00:00,2026-12-18T15:55:00+09:00,False
 15,wind,2,強風注意報,Strong wind advisory,2026-12-19T12:29+00:00,2026-12-20T10:52+00:00,2026-12-20T16:07:00+09:00,False
 16,wave,2,波浪注意報,High waves advisory,2026-12-19T12:29+00:00,2026-12-20T16:11+00:00,2026-12-20T21:02:00+09:00,False
-14,thunder,2,雷注意報,Thunderstorm advisory,2026-12-21T17:57+00:00,2026-12-22T10:17+00:00,2026-12-22T07:56:00+09:00,True
+14,thunder,2,雷注意報,Thunderstorm advisory,2026-12-21T17:57+00:00,2026-12-22T18:00+00:00,2026-12-22T07:56:00+09:00,True
