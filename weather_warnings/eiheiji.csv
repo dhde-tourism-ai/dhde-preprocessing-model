@@ -41,7 +41,7 @@ code,hazard,level,name_ja,name_en,first_seen,last_seen,report_datetime,active
 12,snow,2,大雪注意報,Heavy snow advisory,2026-12-26T07:20+00:00,2026-12-27T15:22+00:00,2026-12-27T23:35:00+09:00,False
 26,snow_accretion,2,着雪注意報,Snow accretion advisory,2026-12-26T07:20+00:00,2026-12-27T15:22+00:00,2026-12-27T23:35:00+09:00,False
 15,wind,2,強風注意報,Strong wind advisory,2026-12-31T09:28+00:00,2026-12-31T17:55+00:00,2027-01-01T00:01:00+09:00,False
-14,thunder,2,雷注意報,Thunderstorm advisory,2026-12-31T09:28+00:00,2027-01-01T18:14+00:00,2027-01-01T10:16:00+09:00,True
-13,wind_snow,2,風雪注意報,Wind and snow advisory,2027-01-01T01:55+00:00,2027-01-01T18:14+00:00,2027-01-01T23:34:00+09:00,True
-12,snow,2,大雪注意報,Heavy snow advisory,2027-01-01T01:55+00:00,2027-01-01T18:14+00:00,2027-01-01T10:16:00+09:00,True
-26,snow_accretion,2,着雪注意報,Snow accretion advisory,2027-01-01T01:55+00:00,2027-01-01T18:14+00:00,2027-01-01T10:16:00+09:00,True
+14,thunder,2,雷注意報,Thunderstorm advisory,2026-12-31T09:28+00:00,2027-01-02T01:59+00:00,2027-01-02T10:11:00+09:00,True
+13,wind_snow,2,風雪注意報,Wind and snow advisory,2027-01-01T01:55+00:00,2027-01-02T01:59+00:00,2027-01-02T04:06:00+09:00,True
+12,snow,2,大雪注意報,Heavy snow advisory,2027-01-01T01:55+00:00,2027-01-02T01:59+00:00,2027-01-02T08:10:00+09:00,True
+26,snow_accretion,2,着雪注意報,Snow accretion advisory,2027-01-01T01:55+00:00,2027-01-02T01:59+00:00,2027-01-02T10:11:00+09:00,True
